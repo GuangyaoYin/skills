@@ -53,7 +53,7 @@ See [research-ppt](skills/research-ppt/README.en.md) for background research, in
 python ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py --repo GuangyaoYin/skills --path skills/scientific-figure-designer
 ```
 
-Includes 2D/3D encoding and multi-panel guidance, reference-figure analysis, color and typography conventions, rendering checks, and an optional Matplotlib styling helper. Chinese defaults to SimSun and Latin text to Times New Roman. Automatic skill selection is enabled.
+Figures use English labels in Arial by default, with 15 pt bold Arial panel labels. The skill uses GMT 6 for geoscience maps and Matplotlib for waveforms, spectra, fitted curves, and statistical plots. It exports figures in PNG format only. The package includes five reference figure analyses, plotting guides, and an optional Matplotlib styling helper. Automatic skill selection is enabled.
 
 ## Manifest
 

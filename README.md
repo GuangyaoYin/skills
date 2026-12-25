@@ -39,7 +39,7 @@ python ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github
 python ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py --repo GuangyaoYin/skills --path skills/scientific-figure-designer
 ```
 
-涵盖二维／三维编码、多面板论证、配色与字号、可复现绘图和渲染验收；默认中文宋体、西文 Times New Roman。包含五张参考图的设计分析、按需读取的绘图指南，以及可选的 Matplotlib 样式辅助脚本。自动选择策略已启用。
+图内标注默认使用英文和 Arial 字体，子图编号使用 15 pt Arial 粗体。地学地图默认用 GMT 6 绘制，波形、频谱、拟合曲线和统计图使用 Matplotlib。结果图仅导出 PNG。包含五张参考图的设计分析、绘图指南和可选的 Matplotlib 样式脚本。已启用自动选择。
 
 ### data-locflow
 
